@@ -1,6 +1,6 @@
 # k-language-bpe
 
-K1742 · 字节对编码 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1742 · 字节对编码 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 字节对编码（BPE）单轮非重叠相邻令牌对合并器，严格满足 out_len + merges == in_len 长度守恒。
 
@@ -11,7 +11,7 @@ K1742 · 字节对编码 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import language_bpe;`：
 
 ```sh
-k add kense-labs/k-language-bpe --version "^0.1.0"
+k add kense-labs/k-language-bpe --version "^0.1.1"
 k lock
 k audit
 ```
