@@ -1,7 +1,7 @@
 namespace language_bpe;
 
 import std;
-import .internal.core;
+import .internal.language_bpe_core;
 
 struct BpeResult {
     ok:      bool    = false,
@@ -24,7 +24,7 @@ fn merge_pair(tokens: const i64[:], pair_a: i64, pair_b: i64, new_id: i64) -> Bp
     var out = BpeResult { ok: true, rc: 0, .. };
     var i: i64 = 0;
     while i < n {
-        if i + 1 < n && core::pair_matches(tokens, i, pair_a, pair_b) {
+        if i + 1 < n && language_bpe_core::pair_matches(tokens, i, pair_a, pair_b) {
             out.tokens[out.out_len] = new_id;
             out.out_len += 1;
             out.merges += 1;

@@ -1,4 +1,4 @@
-namespace core;
+namespace language_bpe_core;
 
 import std;
 
